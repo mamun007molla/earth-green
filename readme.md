@@ -1,13 +1,11 @@
-Here’s a **clean, professional README.md** for your **Green Earth project** 🌱 based on your HTML, CSS (modal/cart), and JS logic 👇
 
----
 
 # 🌱 Green Earth – Plant a Tree, Grow a Future
 
 A modern **plant donation & e-commerce web app** where users can explore plants, view details, and add them to a cart to support tree plantation 🌍
 
 ---
-
+# live : https://vercel.com/md-mamun-mollas-projects/earth-green
 ## 🚀 Features
 
 * 🌿 Browse plants by category
